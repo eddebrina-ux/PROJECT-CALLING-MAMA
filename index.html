@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calling Mama - Jasa Bersih-Bersih Rumah Banda Aceh</title>
+    <meta name="description" content="Jasa bersih-bersih rumah di Banda Aceh. Lihat paket, harga, wilayah layanan, lalu pesan lewat WhatsApp.">
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER + NAVIGASI -->
+    <header class="topbar">
+        <a href="#home" class="brand">
+            <img src="logo.png" alt="Logo Calling Mama">
+            <span>Calling Mama</span>
+        </a>
+        <button id="menuToggle" class="menu-toggle" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+        <nav id="mainNav">
+            <a href="#home">Beranda</a>
+            <a href="#cara">Cara Pesan</a>
+            <a href="#layanan">Layanan &amp; Harga</a>
+            <a href="#wilayah">Wilayah</a>
+            <a href="#faq">FAQ</a>
+            <a href="#kontak">Kontak</a>
+            <a href="#" class="nav-cta wa-link" data-wa="Halo Calling Mama, saya ingin memesan.">Pesan</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">Jasa bantuan rumah tangga &bull; Banda Aceh</p>
+                <h1>Rumah bersih, <span>hati tenang.</span></h1>
+                <p class="lead">
+                    Petugas Calling Mama datang ke rumahmu. Pilih paket, lihat harganya,
+                    lalu pesan langsung lewat WhatsApp tanpa menunggu lama.
+                </p>
+                <div class="hero-actions">
+                    <a href="#" class="button wa-link" data-wa="Halo Calling Mama, saya ingin bertanya tentang layanan bersih-bersih.">Pesan via WhatsApp</a>
+                    <a href="#layanan" class="button button-light">Lihat Layanan</a>
+                </div>
+                <ul class="stats">
+                    <li><strong>2023</strong> berdiri sejak</li>
+                    <li><strong>4</strong> petugas</li>
+                    <li><strong>09.00&ndash;18.00</strong> setiap hari</li>
+                    <li><strong>Rp120rb</strong> harga mulai</li>
+                </ul>
+            </div>
+            <div class="hero-visual">
+                <div class="blob"><img src="logo.png" alt="Logo Calling Mama"></div>
+                <span class="badge b1">&#10024; Petugas berseragam</span>
+                <span class="badge b2">&#128205; Banda Aceh</span>
+                <span class="badge b3">&#9200; Buka setiap hari</span>
+            </div>
+        </section>
+
+        <!-- CARA PESAN -->
+        <section id="cara" class="reveal">
+            <h2>Cara Pesan</h2>
+            <p class="section-note">Hanya empat langkah, semuanya lewat ponsel.</p>
+            <ol class="steps">
+                <li><span>1</span><h3>Pilih paket</h3><p>Lihat durasi, jumlah petugas, dan harga.</p></li>
+                <li><span>2</span><h3>Cek wilayah</h3><p>Pastikan rumahmu terjangkau layanan.</p></li>
+                <li><span>3</span><h3>Kirim pesanan</h3><p>Isi formulir, WhatsApp terbuka otomatis.</p></li>
+                <li><span>4</span><h3>Petugas datang</h3><p>Jadwal dikonfirmasi oleh admin.</p></li>
+            </ol>
+        </section>
+
+        <!-- LAYANAN & HARGA -->
+        <section id="layanan" class="reveal">
+            <h2>Layanan &amp; Harga</h2>
+            <p class="section-note">Harga mengikuti pricelist 2026. Semua paket dikerjakan oleh 2 petugas.</p>
+
+            <div class="filter-menu">
+                <button class="filter-btn active" data-filter="semua">Semua</button>
+                <button class="filter-btn" data-filter="bersih">Bersih-bersih</button>
+                <button class="filter-btn" data-filter="setrika">Setrika</button>
+                <button class="filter-btn" data-filter="halaman">Halaman</button>
+                <button class="filter-btn" data-filter="langganan">Berlangganan</button>
+            </div>
+
+            <!-- Kartu paket dibuat oleh script.js dari data SERVICES -->
+            <div id="serviceGrid" class="menu-container"></div>
+            <p class="pricelist-link"><a href="pricelist-2026.jpg" target="_blank" rel="noopener">Lihat poster pricelist 2026 &rarr;</a></p>
+            <noscript><p>Aktifkan JavaScript untuk melihat daftar paket, atau tanya langsung lewat WhatsApp.</p></noscript>
+        </section>
+
+        <!-- PERALATAN -->
+        <section id="peralatan" class="reveal">
+            <div class="split">
+                <div>
+                    <h2>Peralatan Lengkap</h2>
+                    <p class="section-note">Petugas Calling Mama datang dengan peralatan dan bahan pembersih sendiri.</p>
+                    <ul class="check-list">
+                        <li><strong>Peralatan:</strong> vacuum cleaner, sapu, pel, tuas pel, dan kemoceng</li>
+                        <li><strong>Bahan:</strong> pembersih lantai, antiseptik, pembersih kloset, pembersih serba guna, dan spray pembersih</li>
+                        <li>Petugas berseragam kaos Calling Mama</li>
+                    </ul>
+                </div>
+                <img src="peralatan-bahan.jpg" alt="Poster peralatan dan bahan cleaning service Calling Mama" loading="lazy">
+            </div>
+        </section>
+
+        <!-- WILAYAH -->
+        <section id="wilayah" class="reveal">
+            <h2>Wilayah Layanan</h2>
+            <p class="section-note">Calling Mama melayani Banda Aceh dan sekitarnya. Ketik nama kecamatanmu untuk mengecek; jangkauan akhirnya dikonfirmasi admin lewat WhatsApp.</p>
+            <div class="area-box">
+                <label for="areaInput">Kecamatan</label>
+                <input type="text" id="areaInput" placeholder="Contoh: Syiah Kuala">
+                <p id="areaResult" role="status" aria-live="polite"></p>
+            </div>
+            <div id="areaList" class="chips"></div>
+        </section>
+
+        <!-- HASIL KERJA -->
+        <section id="hasil" class="reveal">
+            <h2>Hasil Kerja</h2>
+            <p class="section-note">Kondisi ruangan sebelum dan sesudah dibersihkan.</p>
+            <div class="ba-grid">
+                <div class="ba-pair">
+                    <figure><img src="kamar-a-sebelum.jpg" alt="Kamar tidur sebelum dibersihkan" loading="lazy"><span class="tag">Sebelum</span></figure>
+                    <figure><img src="kamar-a-sesudah.jpg" alt="Kamar tidur sesudah dibersihkan" loading="lazy"><span class="tag after">Sesudah</span></figure>
+                </div>
+                <div class="ba-pair">
+                    <figure><img src="kamar-b-sebelum.jpg" alt="Sudut kamar sebelum dirapikan" loading="lazy"><span class="tag">Sebelum</span></figure>
+                    <figure><img src="kamar-b-sesudah.jpg" alt="Kamar tidur sesudah dirapikan" loading="lazy"><span class="tag after">Sesudah</span></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERI -->
+        <section id="galeri" class="reveal">
+            <h2>Galeri</h2>
+            <p class="section-note">Dokumentasi pekerjaan Calling Mama.</p>
+            <div class="gallery">
+                <figure><img src="vacuum-karpet.jpg" alt="Petugas membersihkan karpet dengan vacuum cleaner" loading="lazy"><figcaption>Membersihkan karpet</figcaption></figure>
+                <figure><img src="bersih-jendela.jpg" alt="Petugas membersihkan jendela" loading="lazy"><figcaption>Membersihkan jendela</figcaption></figure>
+                <figure><img src="vacuum-kasur.jpg" alt="Petugas membersihkan kasur dengan vacuum cleaner" loading="lazy"><figcaption>Membersihkan kasur</figcaption></figure>
+                <figure><img src="rapikan-halaman.jpg" alt="Petugas merapikan area luar rumah" loading="lazy"><figcaption>Merapikan area luar</figcaption></figure>
+                <figure><img src="petugas-bekerja.jpg" alt="Dua petugas Calling Mama bekerja bersama" loading="lazy"><figcaption>Bekerja berdua</figcaption></figure>
+            </div>
+            <div class="gallery-cta">
+                <a class="button" href="https://www.tiktok.com/@jasabersihrumahbandaaceh" target="_blank" rel="noopener">Lihat video di TikTok</a>
+                <a class="button button-light" href="https://www.instagram.com/callingmama.co" target="_blank" rel="noopener">Lihat di Instagram</a>
+            </div>
+        </section>
+
+        <!-- TESTIMONI -->
+        <section id="testimoni" class="reveal">
+            <div class="split split-rev">
+                <img src="testimoni.jpg" alt="Poster testimoni pelanggan Calling Mama" loading="lazy">
+                <div>
+                    <h2>Kata Mereka</h2>
+                    <p class="section-note">Pelanggan menyampaikan kepuasannya lewat WhatsApp. Terima kasih atas kepercayaannya.</p>
+                    <a href="#" class="button wa-link" data-wa="Halo Calling Mama, saya ingin memesan.">Pesan sekarang</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="reveal">
+            <h2>Pertanyaan Umum</h2>
+            <details><summary>Bagaimana cara memesan?</summary><p>Pilih paket di bagian Layanan, isi formulir di bagian Kontak, lalu kirim. WhatsApp akan terbuka dengan pesan yang sudah terisi.</p></details>
+            <details><summary>Berapa lama pengerjaannya?</summary><p>Sesuai paket: 1 jam (Anak Kos), 2 jam, atau 4 jam. Tiap paket dikerjakan oleh 2 petugas.</p></details>
+            <details><summary>Apakah saya perlu menyiapkan peralatan?</summary><p>Petugas membawa peralatan dan bahan kebersihan sendiri. Konfirmasikan kebutuhan khusus lewat WhatsApp.</p></details>
+            <details><summary>Bagaimana dengan pembayaran?</summary><p>Pembayaran bisa dilakukan secara tunai atau lewat e-wallet. Website ini tidak memproses pembayaran; detailnya dikonfirmasi admin lewat WhatsApp saat jadwal disepakati.</p></details>
+            <details><summary>Apakah data saya disimpan?</summary><p>Tidak. Website ini tidak menyimpan data. Isi formulir hanya diteruskan ke WhatsApp.</p></details>
+        </section>
+
+        <!-- TENTANG & KONTAK -->
+        <section id="kontak" class="reveal">
+            <h2>Tentang &amp; Kontak</h2>
+            <p class="section-note">
+                Calling Mama adalah UMKM jasa bantuan rumah tangga di Banda Aceh sejak 2023.
+                Beroperasi setiap hari pukul 09.00&ndash;18.00 WIB.
+            </p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p><strong>WhatsApp:</strong> <a href="#" class="wa-link" data-wa="Halo Calling Mama, saya ingin bertanya.">Chat sekarang</a></p>
+                    <p><strong>Instagram:</strong> <a href="https://www.instagram.com/callingmama.co" target="_blank" rel="noopener">@callingmama.co</a></p>
+                    <p><strong>TikTok:</strong> <a href="https://www.tiktok.com/@jasabersihrumahbandaaceh" target="_blank" rel="noopener">@jasabersihrumahbandaaceh</a></p>
+                    <p><strong>Lokasi:</strong> Lorong Melati No.1G, Lam Hasan, Kec. Peukan Bada, Kabupaten Aceh Besar, Aceh</p>
+                    <div class="map-box">
+                        <iframe title="Peta lokasi Calling Mama" src="https://www.google.com/maps?q=G7GM%2BJ6+Lam+Hasan+Aceh+Besar&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <a class="button" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=G7GM%2BJ6+Lam+Hasan+Aceh+Besar">Buka di Google Maps</a>
+                    </div>
+                </div>
+
+                <form id="orderForm" novalidate>
+                    <h3>Formulir Pemesanan</h3>
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div class="form-group">
+                        <label for="paket">Paket</label>
+                        <select id="paket" name="paket"><option value="">Pilih paket</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="kecamatan">Kecamatan</label>
+                        <input type="text" id="kecamatan" name="kecamatan" placeholder="Contoh: Kuta Alam">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Catatan (opsional)</label>
+                        <textarea id="message" name="message" rows="3" placeholder="Hari dan jam yang diinginkan"></textarea>
+                    </div>
+                    <button type="submit">Kirim ke WhatsApp</button>
+                    <p id="formMessage" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Calling Mama. Dibuat oleh Kelompok 2, Bisnis Digital FEB USK.</p>
+    </footer>
+
+    <a href="#" class="wa-float wa-link" data-wa="Halo Calling Mama, saya ingin memesan." aria-label="Chat WhatsApp">WA</a>
+    <button id="backToTop" aria-label="Kembali ke atas">&uarr;</button>
+</body>
+</html>
