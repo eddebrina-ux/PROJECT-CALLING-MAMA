@@ -212,24 +212,3 @@ footer { margin-top: 3rem; background: linear-gradient(135deg, var(--primary-dar
     .stats { grid-template-columns: repeat(2, 1fr); }
     .hero { border-radius: 26px; }
 }
-/* ===== BAGIAN BARU ===== */
-.split { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2.2rem; align-items: center; }
-.split img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
-.check-list { list-style: none; }
-.check-list li { position: relative; padding: 0.7rem 0 0.7rem 2rem; border-bottom: 1px solid var(--border); }
-.check-list li::before { content: "\2713"; position: absolute; left: 0; top: 0.7rem; width: 1.4rem; height: 1.4rem; display: grid; place-items: center; border-radius: 50%; background: var(--primary); color: var(--white); font-size: 0.8rem; font-weight: bold; }
-.pricelist-link { margin-top: 1.5rem; font-weight: 700; }
-.ba-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
-.ba-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
-.ba-pair figure { position: relative; overflow: hidden; border-radius: var(--radius); background: var(--border); }
-.ba-pair img { width: 100%; height: 340px; object-fit: cover; }
-.tag { position: absolute; top: 0.7rem; left: 0.7rem; background: var(--white); color: var(--primary-dark); font-size: 0.8rem; font-weight: 700; padding: 0.25rem 0.8rem; border-radius: 999px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); }
-.tag.after { background: var(--accent); color: #3a2a00; }
-.testi-box { margin-top: 2.8rem; text-align: center; }
-.testi-box h3 { color: var(--primary-dark); font-size: 1.4rem; }
-.testi-box img { max-width: 440px; margin: 1rem auto 1.2rem; border-radius: var(--radius); box-shadow: var(--shadow); }
-.gallery-cta { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.8rem; }
-.map-box iframe { width: 100%; height: 260px; border: 0; border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 0.8rem; background: var(--border); }
-.map-box .button { display: block; text-align: center; }
-@media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
-@media (max-width: 768px) { .ba-grid { grid-template-columns: 1fr; } .ba-pair img { height: 260px; } }
